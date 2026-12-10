@@ -15,7 +15,7 @@ sudo apt-get install -y \
     ripgrep
 
 # Oh My Zsh
-if [ ! -d "$HOME/.oh-my-zsh" ]; then
+if [ ! -d "$HOME/.oh-my-zsh/oh-my-zsh.sh" ]; then
     echo "==> Installing Oh My Zsh..."
 
     export RUNZSH=no
