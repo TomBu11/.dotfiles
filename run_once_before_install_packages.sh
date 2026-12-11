@@ -15,11 +15,11 @@ sudo apt-get install -y \
     ripgrep
 
 # Oh My Zsh
-if [ ! -d "$HOME/.oh-my-zsh/oh-my-zsh.sh" ]; then
+if [ ! -d "$HOME/.oh-my-zsh" ]; then
     echo "==> Installing Oh My Zsh..."
 
     export RUNZSH=no
-    export CHSH=no
+    export CHSH=yes
     export KEEP_ZSHRC=yes
 
     sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
